@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — CancelCue</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #059669;
+      --border: #e2e8f0;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 780px;
+      margin: 40px auto;
+      padding: 32px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .header img {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+    }
+    h1 { margin: 0; font-size: 1.75rem; }
+    h2 { margin-top: 28px; color: var(--accent); font-size: 1.15rem; }
+    p, li { color: var(--muted); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.94rem;
+    }
+    th { color: var(--text); background: #f1f5f9; }
+    code {
+      background: #ecfdf5;
+      color: #065f46;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="header">
+      <img src="icon.png" alt="CancelCue Logo" />
+      <div>
+        <h1>Privacy Policy for CancelCue</h1>
+        <small>Effective Date: December 18, 2026 &middot; Package: <code>com.cancelcue.app</code></small>
+      </div>
+    </div>
+
+    <h2>1. Overview &amp; 100% Offline Guarantee</h2>
+    <p>
+      CancelCue is built as a <strong>100% offline</strong> Android micro-app. Your subscription records,
+      free-trial dates, amounts, cancellation notes, and preferences never leave your device.
+    </p>
+    <ul>
+      <li><strong>Zero Network Access:</strong> CancelCue does not declare <code>android.permission.INTERNET</code> or <code>android.permission.ACCESS_NETWORK_STATE</code>.</li>
+      <li><strong>Zero Third-Party SDKs:</strong> No ads, no analytics trackers, no crash-reporting uploads, and no cloud sync.</li>
+      <li><strong>No Account Required:</strong> No sign-up, email, phone number, or payment method is ever collected.</li>
+    </ul>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <ul>
+      <li><strong>Room SQLite Database (<code>cancelcue.db</code>):</strong> Service name, category, free-trial flag, amount, billing cycle, renewal date, reminder lead-time, active/cancelled status, and optional cancellation notes.</li>
+      <li><strong>SharedPreferences (<code>cancelcue_prefs</code>):</strong> Theme mode, Material You dynamic color, dashboard card style, default currency, and reminder preferences.</li>
+    </ul>
+
+    <h2>3. Android Permissions &amp; Uses</h2>
+    <table>
+      <thead>
+        <tr><th>Permission</th><th>Android Version</th><th>Purpose &amp; Use</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>POST_NOTIFICATIONS</code></td>
+          <td>Android 13+</td>
+          <td>Displays local notifications before a free trial ends or a subscription renews.</td>
+        </tr>
+        <tr>
+          <td><code>SCHEDULE_EXACT_ALARM</code></td>
+          <td>Android 12+</td>
+          <td>Schedules exact-time offline <code>AlarmManager</code> reminders (including Alarm Clock mode) so alerts fire on time even in Doze mode.</td>
+        </tr>
+        <tr>
+          <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+          <td>Android 8+</td>
+          <td>Reschedules active offline reminders after device reboot or app update.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. User-Initiated Local Backup</h2>
+    <p>
+      Export and Import Backup use Android's Storage Access Framework (system file picker) only when explicitly initiated by you.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      CancelCue does not collect, transmit, or share personal information from any user, including children under 13.
+    </p>
+  </main>
+</body>
+</html>
