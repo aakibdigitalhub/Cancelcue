@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – CancelCue</title>
+<meta name="description" content="Privacy Policy for CancelCue, a 100% offline Android app for tracking free trials and subscription renewals. No internet permission, no accounts, no third-party SDKs.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%94%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f6f7f4;
+    --surface: #ffffff;
+    --ink: #1b2421;
+    --muted: #55625d;
+    --rule: #d6dcd6;
+    --accent: #0f5c5a;
+    --accent-soft: #e3efec;
+    --code-bg: #eceee9;
+    --serif: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101514;
+      --surface: #171d1b;
+      --ink: #e4e9e6;
+      --muted: #9aa8a2;
+      --rule: #2b3532;
+      --accent: #6cc4be;
+      --accent-soft: #16302d;
+      --code-bg: #1f2826;
+      color-scheme: dark;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  .page {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 3.5rem 1.25rem 4rem;
+  }
+
+  header { margin-bottom: 2.5rem; }
+  .app-name {
+    font-family: var(--sans);
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--accent);
+    margin: 0 0 0.5rem;
+  }
+  h1 {
+    font-family: var(--sans);
+    font-size: clamp(2rem, 6vw, 2.75rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin: 0 0 1.5rem;
+  }
+  .meta {
+    font-family: var(--sans);
+    font-size: 0.9rem;
+    color: var(--muted);
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.25rem 1.25rem;
+    margin: 0;
+    padding-top: 1rem;
+    border-top: 1px solid var(--rule);
+  }
+  .meta dt { font-weight: 600; color: var(--ink); }
+  .meta dd { margin: 0; overflow-wrap: anywhere; }
+
+  .summary {
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    padding: 1rem 1.25rem;
+    margin: 0 0 2.5rem;
+    font-family: var(--sans);
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  .summary strong { display: block; margin-bottom: 0.25rem; }
+  .summary span { display: block; }
+
+  nav.toc {
+    font-family: var(--sans);
+    font-size: 0.95rem;
+    margin-bottom: 2.5rem;
+  }
+  nav.toc h2 {
+    font-size: 1rem;
+    margin: 0 0 0.5rem;
+    border: 0;
+    padding: 0;
+  }
+  nav.toc ol { margin: 0; padding-left: 1.25rem; }
+  nav.toc li { margin: 0.2rem 0; }
+
+  a { color: var(--accent); text-underline-offset: 0.18em; }
+  a:focus-visible, summary:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  section { margin-top: 2.75rem; }
+  h2 {
+    font-family: var(--sans);
+    font-size: 1.4rem;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.75rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+  }
+  p { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; margin: 0 0 1rem; }
+  li { margin: 0.5rem 0; }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.86em;
+    background: var(--code-bg);
+    padding: 0.12em 0.4em;
+    border-radius: 4px;
+    overflow-wrap: anywhere;
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    margin: 1.25rem 0;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: var(--surface);
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 34rem;
+    font-family: var(--sans);
+    font-size: 0.93rem;
+    line-height: 1.55;
+  }
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  tr:last-child td { border-bottom: 0; }
+  th { background: var(--code-bg); font-weight: 600; }
+
+  footer {
+    margin-top: 3.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+
+  @media (max-width: 480px) {
+    body { font-size: 1rem; }
+    .page { padding-top: 2.25rem; }
+    .meta { grid-template-columns: 1fr; gap: 0; }
+    .meta dd { margin-bottom: 0.5rem; }
+  }
+
+  @media print {
+    :root { --bg: #fff; --surface: #fff; --ink: #000; --muted: #333; --rule: #bbb; --accent: #000; --accent-soft: #f0f0f0; --code-bg: #eee; }
+    .page { max-width: none; padding: 0; }
+    nav.toc { display: none; }
+    a { text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header>
+    <p class="app-name">CancelCue</p>
+    <h1>Privacy Policy</h1>
+    <dl class="meta">
+      <dt>Effective date</dt><dd>December 18, 2026</dd>
+      <dt>App</dt><dd>CancelCue (Free-Trial &amp; Subscription Renewal Killer)</dd>
+      <dt>Package ID</dt><dd><code>com.cancelcue.app</code></dd>
+      <dt>Developer</dt><dd>Aakib Digital Hub</dd>
+      <dt>Support email</dt><dd><a href="mailto:mrmasum643@gmail.com">mrmasum643@gmail.com</a></dd>
+    </dl>
+  </header>
+
+  <div class="summary">
+    <strong>The short version</strong>
+    <span>CancelCue works entirely offline. It has no internet permission, no accounts, and no third-party SDKs, so your data never leaves your device.</span>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#overview">Overview &amp; 100% offline guarantee</a></li>
+      <li><a href="#data-stored">Data stored locally on your device</a></li>
+      <li><a href="#permissions">Android permissions &amp; why each is used</a></li>
+      <li><a href="#backup">User-initiated local backup</a></li>
+      <li><a href="#children">Children’s privacy</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <section id="overview">
+    <h2>1. Overview &amp; 100% offline guarantee</h2>
+    <p>CancelCue is built as a <strong>100% offline</strong> Android micro-app. Your subscription records, free-trial dates, amounts, cancellation notes, and preferences <strong>never leave your device</strong>.</p>
+    <ul>
+      <li><strong>Zero network access:</strong> CancelCue does <strong>not</strong> declare <code>android.permission.INTERNET</code> or <code>android.permission.ACCESS_NETWORK_STATE</code>. It is technically incapable of making network requests.</li>
+      <li><strong>Zero third-party SDKs:</strong> CancelCue contains no advertising SDKs, no analytics trackers, no crash-reporting uploads, and no cloud sync services.</li>
+      <li><strong>No account required:</strong> You do not sign up, log in, or provide an email address, phone number, or payment method.</li>
+    </ul>
+  </section>
+
+  <section id="data-stored">
+    <h2>2. Data stored locally on your device</h2>
+    <p>All data you enter is stored strictly in your device’s private application sandbox:</p>
+    <ul>
+      <li><strong>Room SQLite database (<code>cancelcue.db</code>):</strong> Subscription or service name, category, free-trial flag, amount, billing cycle, renewal or trial-end date, reminder lead-time, active or cancelled status, and optional cancellation notes.</li>
+      <li><strong>SharedPreferences (<code>cancelcue_prefs</code>):</strong> Appearance settings (Theme Mode, Material You Dynamic Color, Dashboard Card Style) and reminder preferences (default lead-time, preferred reminder time, High-Reliability Alarm Mode).</li>
+    </ul>
+    <p>You can delete individual records at any time inside the app, clear all data via Android App Settings, or uninstall the app to permanently remove all local data.</p>
+  </section>
+
+  <section id="permissions">
+    <h2>3. Android permissions &amp; why each is used</h2>
+    <p>CancelCue requests only the minimal permissions required to deliver reliable offline renewal reminders:</p>
+
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Permissions table">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Permission</th>
+            <th scope="col">Android version</th>
+            <th scope="col">Purpose &amp; use</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>android.permission.POST_NOTIFICATIONS</code></td>
+            <td>Android 13+ (API 33+)</td>
+            <td>Displays local device notifications alerting you before a free trial ends or a subscription renews. Requested at runtime; you can revoke it anytime in system settings.</td>
+          </tr>
+          <tr>
+            <td><code>android.permission.SCHEDULE_EXACT_ALARM</code></td>
+            <td>Android 12+ (API 31+)</td>
+            <td>Schedules exact-time offline reminders via Android <code>AlarmManager</code> (including Alarm Clock mode when enabled) so alerts fire reliably even when the device is in Doze mode. Falls back to inexact <code>AlarmManager</code> alerts if not granted.</td>
+          </tr>
+          <tr>
+            <td><code>android.permission.RECEIVE_BOOT_COMPLETED</code></td>
+            <td>Android 8+ (API 26+)</td>
+            <td>Automatically reschedules your active offline <code>AlarmManager</code> reminders after your device reboots or after an app update (<code>BOOT_COMPLETED</code> / <code>MY_PACKAGE_REPLACED</code>).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>CancelCue does <strong>not</strong> request <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>READ_CONTACTS</code>, <code>ACCESS_FINE_LOCATION</code>, <code>CAMERA</code>, or broad storage permissions.</p>
+  </section>
+
+  <section id="backup">
+    <h2>4. User-initiated local backup (export &amp; import)</h2>
+    <ul>
+      <li><strong>Export backup (JSON):</strong> Uses Android’s Storage Access Framework (<code>CreateDocument</code>) so you can save a local <code>.json</code> copy of your subscriptions to a folder you choose.</li>
+      <li><strong>Import backup (JSON):</strong> Uses Android’s Storage Access Framework (<code>OpenDocument</code>) to restore subscriptions from a <code>.json</code> file you select.</li>
+    </ul>
+    <p>CancelCue only accesses the specific file you pick through the system file picker and never scans your device storage.</p>
+  </section>
+
+  <section id="children">
+    <h2>5. Children’s privacy</h2>
+    <p>CancelCue does not collect, transmit, or share personal information from any user, including children under 13.</p>
+  </section>
+
+  <section id="changes">
+    <h2>6. Changes to this policy</h2>
+    <p>If future updates introduce new permissions or features, this Privacy Policy will be updated alongside the app release.</p>
+  </section>
+
+  <section id="contact">
+    <h2>7. Contact us</h2>
+    <p>CancelCue is developed and published by <strong>Aakib Digital Hub</strong>. If you have any questions about this Privacy Policy or the app, you can reach us at <a href="mailto:mrmasum643@gmail.com">mrmasum643@gmail.com</a>.</p>
+  </section>
+
+  <footer>
+    CancelCue by Aakib Digital Hub &middot; <code>com.cancelcue.app</code> &middot; Effective December 18, 2026
+  </footer>
+
+</main>
+</body>
+</html>
